@@ -917,14 +917,8 @@ css: css
 js: js
 images: images
 
-giscus:
+twikoo:
   enable: true
-  repo: SysAether/blog-comments
-  repo_id: R_kgDOWnVbsg
-  category: Announcements
-  category_id: DIC_kwDOWnVbss4DOu1l
-  mapping: pathname
-  reactions_enabled: 1
-  emit_metadata: 0
-  theme: preferred_color_scheme
-  lang: zh-CN
+  visitor: true
+  envId: https://twikoo-netlify-7ob1.netlify.app
+  

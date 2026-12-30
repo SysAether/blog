@@ -4,9 +4,7 @@ date: 2026-12-30 11:06:51
 tags:
     - 动态规划
     - 线性DP
-categories:
-    - 题解
-    - 蒟蒻的学习笔记
+categories: [[题解], [蒟蒻的学习笔记]]
 ---
 
 [原题链接](https://www.acwing.com/problem/content/description/273/)

@@ -91,20 +91,3 @@ auto main(void)->int{
     return 0;
 }
 ```
-
-
-$$
-\begin{aligned}
-a &= b \\
-c &= d \\
-e &= f
-\end{aligned}
-$$
-
-行内公式：\(a_i^2+b_i^2=c_i^2\)。
-
-块级公式：
-
-\[
-\sum_{i=1}^{n} i = \frac{n(n+1)}{2}
-\]

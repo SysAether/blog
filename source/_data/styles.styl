@@ -23,3 +23,26 @@ kbd,
 samp {
   font-family: 'SarasaFixedSCWeb', monospace !important;
 }
+
+:not(pre) > code {
+  background-color: #eaecef;
+  color: #333;
+  padding: 2px 5px;
+  margin: 0 2px;
+  border-radius: 3px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :not(pre) > code {
+    background-color: #3a3a3a;
+    color: #ccc;
+  }
+}
+
+/* 优化任务列表（Task List）的复选框间距与对齐 */
+.post-body input[type="checkbox"] {
+  margin-right: 8px;       /* 拉开复选框和右侧文字的距离，觉得不够可以改成 10px */
+  vertical-align: middle;  /* 让复选框和文字在垂直方向上居中对齐 */
+  position: relative;
+  top: -1px;               /* 微调 1px 消除视觉偏下 */
+}

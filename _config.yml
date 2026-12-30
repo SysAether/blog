@@ -107,3 +107,17 @@ pandoc:
   args:
     - --math-method=mathjax
     - --from=markdown+tex_math_single_backslash
+
+darkmode_js:
+  enable: true
+  bottom: '72px'
+  right: '30px'
+  left: 'unset'
+  time: '0.5s'
+  mixColor: 'transparent'
+  backgroundColor: 'transparent'
+  buttonColorDark: '#100f2c'
+  buttonColorLight: '#fff'
+  saveInCookies: true
+  label: '🌓'
+  autoMatchOsTheme: true

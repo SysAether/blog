@@ -46,3 +46,19 @@ samp {
   position: relative;
   top: -1px;               /* 微调 1px 消除视觉偏下 */
 }
+
+/* 让代码块和行内代码不受 darkmode.js 全局反色滤镜干扰 */
+.darkmode--activated .post-body .highlight,
+.darkmode--activated :not(pre) > code {
+  isolation: isolate;
+}
+
+/* 暗色模式下给行内代码设置干净的深灰底色 */
+.darkmode--activated :not(pre) > code {
+  background-color: #3a3a3a !important;
+  color: #e6e6e6 !important;
+}
+
+body, .main-inner, .header-inner, .sidebar-inner, .post-block {
+  transition: background-color 0.3s ease, color 0.3s ease !important;
+}

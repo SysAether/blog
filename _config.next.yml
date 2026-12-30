@@ -44,7 +44,7 @@ custom_file_path:
 scheme: Gemini
 
 # Dark Mode
-darkmode: true
+darkmode: false
 
 # Light-Dark Mode
 lightdark:
@@ -385,7 +385,7 @@ codeblock:
     enable: false
     height: 500
   # Display language name
-  language: false
+  language: true
 
 back2top:
   enable: true

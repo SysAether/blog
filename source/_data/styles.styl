@@ -62,3 +62,15 @@ samp {
 body, .main-inner, .header-inner, .sidebar-inner, .post-block {
   transition: background-color 0.3s ease, color 0.3s ease !important;
 }
+
+/* 让 Giscus 评论框在卡片内部铺满，且不撑宽外层卡片 */
+.giscus,
+.giscus-frame {
+  width: 100% !important;
+  max-width: 100% !important;
+  border: none !important;
+}
+
+.darkmode--activated .comments {
+  isolation: isolate;
+}

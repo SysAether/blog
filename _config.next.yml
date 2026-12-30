@@ -920,5 +920,5 @@ images: images
 twikoo:
   enable: true
   visitor: true
-  envId: https://twikoo-netlify-7ob1.netlify.app
+  envId: https://twikoo-netlify-7ob1.netlify.app/.netlify/functions/twikoo
   

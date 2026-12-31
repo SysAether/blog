@@ -86,6 +86,6 @@ body, .main-inner, .header-inner, .sidebar-inner, .post-block {
   transition: background-color 0.3s ease, color 0.3s ease !important;
 }
 
-body.index .post-meta-item:has(#twikoo_visitors) {
+body:not(:has(#twikoo-comments)) .post-meta-item:has(#twikoo_visitors) {
   display: none !important;
 }

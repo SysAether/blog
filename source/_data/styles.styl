@@ -89,3 +89,39 @@ body, .main-inner, .header-inner, .sidebar-inner, .post-block {
 body:not(:has(#twikoo-comments)) .post-meta-item:has(#twikoo_visitors) {
   display: none !important;
 }
+.fa-custom-bilibili::before,
+.fa-custom-codeforces::before {
+  content: "" !important;
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  background-color: currentColor;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+}
+
+.fa-custom-bilibili::before {
+  -webkit-mask-image: url("/images/social/bilibili.svg");
+  mask-image: url("/images/social/bilibili.svg");
+}
+
+.fa-custom-codeforces::before {
+  -webkit-mask-image: url("/images/social/codeforces.svg");
+  mask-image: url("/images/social/codeforces.svg");
+}
+
+.fa-custom-libreoj::before {
+  content: "" !important;
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  background-color: currentColor;
+  -webkit-mask: url("/images/social/libreoj.svg") center / contain no-repeat;
+  mask: url("/images/social/libreoj.svg") center / contain no-repeat;
+}

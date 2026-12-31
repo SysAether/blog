@@ -1,4 +1,32 @@
 @font-face {
+  font-family: 'GeistSansWeb';
+  src: url('/fonts/GeistSans.woff2') format('woff2-variations');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GeistSansWeb';
+  src: url('/fonts/GeistSans-Italic.woff2') format('woff2-variations');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* 极简全站字体设置：英文用 GeistSansWeb，中文完全交给浏览器自动回退系统默认无衬线体 */
+/* 精准排除 code / pre / .highlight，绝不误伤任何代码块内的 span 标签 */
+body,
+h1, h2, h3, h4, h5, h6,
+p, li, a, blockquote, table, th, td,
+.post-body,
+.post-title,
+.site-title,
+.menu-item a {
+  font-family: 'GeistSansWeb', sans-serif !important;
+}
+
+@font-face {
   font-family: 'SarasaFixedSCWeb';
   src: url('/fonts/SarasaFixedSC-Regular.woff2') format('woff2');
   font-weight: 400;

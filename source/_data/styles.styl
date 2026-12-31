@@ -14,8 +14,6 @@
   font-display: swap;
 }
 
-/* 极简全站字体设置：英文用 GeistSansWeb，中文完全交给浏览器自动回退系统默认无衬线体 */
-/* 精准排除 code / pre / .highlight，绝不误伤任何代码块内的 span 标签 */
 body,
 h1, h2, h3, h4, h5, h6,
 p, li, a, blockquote, table, th, td,
@@ -67,21 +65,18 @@ samp {
   }
 }
 
-/* 优化任务列表（Task List）的复选框间距与对齐 */
 .post-body input[type="checkbox"] {
-  margin-right: 8px;       /* 拉开复选框和右侧文字的距离，觉得不够可以改成 10px */
-  vertical-align: middle;  /* 让复选框和文字在垂直方向上居中对齐 */
+  margin-right: 8px;
+  vertical-align: middle;
   position: relative;
-  top: -1px;               /* 微调 1px 消除视觉偏下 */
+  top: -1px;
 }
 
-/* 让代码块和行内代码不受 darkmode.js 全局反色滤镜干扰 */
 .darkmode--activated .post-body .highlight,
 .darkmode--activated :not(pre) > code {
   isolation: isolate;
 }
 
-/* 暗色模式下给行内代码设置干净的深灰底色 */
 .darkmode--activated :not(pre) > code {
   background-color: #3a3a3a !important;
   color: #e6e6e6 !important;
@@ -89,4 +84,8 @@ samp {
 
 body, .main-inner, .header-inner, .sidebar-inner, .post-block {
   transition: background-color 0.3s ease, color 0.3s ease !important;
+}
+
+body.index .post-meta-item:has(#twikoo_visitors) {
+  display: none !important;
 }

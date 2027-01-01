@@ -1,0 +1,34 @@
+<div class="site-overview-wrap sidebar-panel sidebar-panel-active" style="margin-top: 12px; padding: 14px 16px; text-align: center;">
+  <div style="font-size: 13px; color: #999; margin-bottom: 8px; letter-spacing: 1px;">
+    <i class="fa fa-quote-left" style="margin-right: 4px;"></i>一言 · Hitokoto
+  </div>
+  <div id="hitokoto_box" style="cursor: pointer;" title="点击换一句">
+    <p id="hitokoto_text" style="font-size: 13.5px; line-height: 1.6; margin: 0 0 6px 0; color: inherit;">
+      正在加载一言...
+    </p>
+    <p id="hitokoto_from" style="font-size: 12px; color: #888; margin: 0; text-align: right;">
+      —— 加载中
+    </p>
+  </div>
+</div>
+
+<script>
+  function fetchHitokoto() {
+    fetch('https://v1.hitokoto.cn/?c=a')
+      .then(response => response.json())
+      .then(data => {
+        document.getElementById('hitokoto_text').innerText = data.hitokoto;
+        const fromText = data.from_who ? `${data.from_who}《${data.from}》` : `《${data.from}》`;
+        document.getElementById('hitokoto_from').innerText = '—— ' + fromText;
+      })
+      .catch(err => {
+        document.getElementById('hitokoto_text').innerText = '海内存知己，天涯若比邻。';
+        document.getElementById('hitokoto_from').innerText = '—— 王勃';
+      });
+  }
+
+  // 页面加载时获取一次
+  document.addEventListener('DOMContentLoaded', fetchHitokoto);
+  // 点击卡片手动刷新一言
+  document.getElementById('hitokoto_box').addEventListener('click', fetchHitokoto);
+</script>
